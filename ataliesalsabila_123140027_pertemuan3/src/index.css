@@ -1,0 +1,107 @@
+/* Design tokens: palet ungu + aksen pink & teal */
+:root {
+  --purple-900: #2e1065;
+  --purple-700: #6d28d9;
+  --purple-600: #7c3aed;
+  --purple-500: #8b5cf6;
+  --purple-300: #c4b5fd;
+  --purple-100: #ede9fe;
+  --purple-50: #f5f3ff;
+
+  --pink-500: #ec4899;
+  --pink-100: #fce7f3;
+  --teal-600: #0d9488;
+  --teal-100: #ccfbf1;
+  --amber-600: #d97706;
+  --amber-100: #fef3c7;
+  --red-600: #dc2626;
+  --red-100: #fee2e2;
+
+  --text: #1f1537;
+  --text-muted: #6b6485;
+  --surface: #ffffff;
+  --border: #e4defa;
+  --radius: 14px;
+  --shadow: 0 8px 24px rgba(124, 58, 237, 0.1);
+
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--purple-50) 0%, #faf5ff 100%);
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Tombol umum yang dipakai di banyak komponen */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:focus-visible,
+input:focus-visible,
+select:focus-visible,
+.filter-tab:focus-visible {
+  outline: 3px solid var(--purple-300);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--purple-600), var(--purple-500));
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--purple-700), var(--purple-600));
+}
+
+.btn-ghost {
+  background: var(--purple-50);
+  color: var(--purple-700);
+  border-color: var(--border);
+}
+
+.btn-ghost:hover {
+  background: var(--purple-100);
+}
+
+.btn-danger {
+  background: var(--red-100);
+  color: var(--red-600);
+}
+
+.btn-danger:hover {
+  background: #fecaca;
+}
+
+.btn-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}

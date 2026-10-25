@@ -1,0 +1,49 @@
+.home__hero {
+  padding: 2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--purple-600), var(--pink-500));
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.home__hero h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.home__hero p {
+  opacity: 0.92;
+}
+
+.home__layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.home__form {
+  position: sticky;
+  top: 5rem;
+}
+
+.home__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.home__count {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 800px) {
+  .home__layout {
+    grid-template-columns: 1fr;
+  }
+  .home__form {
+    position: static;
+  }
+}

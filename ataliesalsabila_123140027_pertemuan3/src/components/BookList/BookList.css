@@ -1,0 +1,109 @@
+.book-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.book-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(124, 58, 237, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.book-item__cover {
+  flex-shrink: 0;
+  width: 52px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px 12px 12px 8px;
+  background: linear-gradient(135deg, var(--purple-600), var(--pink-500));
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  box-shadow: inset 4px 0 0 rgba(0, 0, 0, 0.15);
+}
+
+.book-item__info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+}
+
+.book-item__title {
+  font-size: 1.05rem;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.book-item__author {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.badge {
+  margin-top: 0.2rem;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badge--milik {
+  background: var(--purple-100);
+  color: var(--purple-700);
+}
+
+.badge--baca {
+  background: var(--teal-100);
+  color: var(--teal-600);
+}
+
+.badge--beli {
+  background: var(--pink-100);
+  color: var(--pink-500);
+}
+
+.book-item__actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.book-list__empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: var(--surface);
+  border: 2px dashed var(--purple-300);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+}
+
+.book-list__empty-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 520px) {
+  .book-item {
+    flex-wrap: wrap;
+  }
+  .book-item__actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

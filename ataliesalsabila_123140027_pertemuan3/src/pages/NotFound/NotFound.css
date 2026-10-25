@@ -1,0 +1,21 @@
+.not-found {
+  text-align: center;
+  padding: 4rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.not-found h1 {
+  font-size: 5rem;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--purple-600), var(--pink-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.not-found p {
+  color: var(--text-muted);
+}

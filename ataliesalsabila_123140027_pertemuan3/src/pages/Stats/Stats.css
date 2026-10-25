@@ -1,0 +1,116 @@
+.stats__hero {
+  padding: 2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--purple-900), var(--purple-600));
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.stats__hero h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.stats__total {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.stats__total-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--purple-600), var(--pink-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stats__total-label {
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--purple-600);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(124, 58, 237, 0.06);
+}
+
+.stat-card--owned {
+  border-top-color: var(--purple-600);
+  --accent: var(--purple-600);
+}
+
+.stat-card--reading {
+  border-top-color: var(--teal-600);
+  --accent: var(--teal-600);
+}
+
+.stat-card--wishlist {
+  border-top-color: var(--pink-500);
+  --accent: var(--pink-500);
+}
+
+.stat-card__count {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.stat-card__label {
+  font-weight: 700;
+}
+
+.stat-card__bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--purple-100);
+  overflow: hidden;
+  margin-top: 0.3rem;
+}
+
+.stat-card__bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+.stat-card__percent {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.stats__empty {
+  margin-top: 1.25rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.stats__empty a {
+  color: var(--purple-600);
+  font-weight: 700;
+}

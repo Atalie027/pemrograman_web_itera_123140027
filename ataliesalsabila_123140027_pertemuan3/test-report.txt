@@ -1,0 +1,37 @@
+
+> dakim-122140001-pertemuan3@0.0.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.0.5 /home/claude/DAKIM_122140001_pertemuan3
+
+ ✓ src/App.test.jsx > App (integrasi) > menambah buku, menampilkannya, dan menyimpannya ke localStorage 349ms
+ ✓ src/App.test.jsx > App (integrasi) > mencari buku berdasarkan judul atau penulis 295ms
+ ✓ src/App.test.jsx > App (integrasi) > memfilter buku berdasarkan status 243ms
+ ✓ src/App.test.jsx > App (integrasi) > mengedit buku yang sudah ada 204ms
+ ✓ src/App.test.jsx > App (integrasi) > menghapus buku setelah konfirmasi 138ms
+ ✓ src/App.test.jsx > App (integrasi) > berpindah ke halaman statistik lewat navbar 127ms
+ ✓ src/components/BookForm/BookForm.test.jsx > BookForm > menampilkan pesan error dan tidak submit jika kolom kosong 197ms
+ ✓ src/components/BookForm/BookForm.test.jsx > BookForm > memanggil onSubmit dengan data yang sudah di-trim saat valid 165ms
+ ✓ src/components/BookForm/BookForm.test.jsx > BookForm > mengisi form dengan data buku saat mode edit 11ms
+ ✓ src/components/BookList/BookList.test.jsx > BookList > menampilkan pesan kosong jika belum ada buku 28ms
+ ✓ src/components/BookList/BookList.test.jsx > BookList > menampilkan pesan berbeda saat hasil filter kosong 5ms
+ ✓ src/components/BookList/BookList.test.jsx > BookList > merender semua buku beserta label statusnya 123ms
+ ✓ src/components/BookList/BookList.test.jsx > BookList > memanggil onEdit dan onDelete saat tombol diklik 66ms
+ ✓ src/components/BookFilter/BookFilter.test.jsx > BookFilter > memanggil onFilterChange saat tab status diklik 233ms
+ ✓ src/components/BookFilter/BookFilter.test.jsx > BookFilter > menandai tab aktif dan memanggil onSearchChange saat mengetik 40ms
+ ✓ src/hooks/useLocalStorage.test.js > useLocalStorage > memakai nilai awal jika localStorage kosong 14ms
+ ✓ src/hooks/useLocalStorage.test.js > useLocalStorage > membaca data yang sudah tersimpan di localStorage 2ms
+ ✓ src/hooks/useLocalStorage.test.js > useLocalStorage > menyimpan perubahan nilai ke localStorage 3ms
+ ✓ src/hooks/useBookStats.test.js > useBookStats > menghitung total dan jumlah per status dengan benar 14ms
+ ✓ src/hooks/useBookStats.test.js > useBookStats > mengembalikan 0 (bukan NaN) saat tidak ada buku 2ms
+
+ Test Files  6 passed (6)
+      Tests  20 passed (20)
+   Start at  11:47:47
+   Duration  7.50s (environment 53%, tests 34%, setup 9%, import 3%, transform 1%, worker 1%)
+
+Environment  jsdom was created 6 times · 3.57s total, 53% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
