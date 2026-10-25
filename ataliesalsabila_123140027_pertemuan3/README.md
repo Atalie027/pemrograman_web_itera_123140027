@@ -60,7 +60,10 @@ Perintah lain:
 | --- | --- |
 | ![Filter](screenshots/04-filter-status.png) | ![Statistik](screenshots/05-statistik.png) |
 
-Tampilan awal (belum ada buku): `screenshots/01-beranda-kosong.png`
+| Tampilan awal | Belum ada buku |
+| --- | --- |
+| ![Beranda](screenshots/01-beranda-kosong.png) |
+
 
 ## Fitur React yang Digunakan
 
@@ -123,8 +126,11 @@ Jalankan:
 npm test
 ```
 
-Hasil eksekusi terakhir tersimpan di `test-report.txt` (20 dari 20 test lulus).
-Untuk laporan, ambil screenshot terminal saat menjalankan `npm test` di komputer Anda.
+### Laporan Hasil Testing
+
+Hasil eksekusi `npm test`: **20 dari 20 test lulus**.
+
+![Hasil unit test](screenshots/06-hasil-test.png)
 
 ## Teknologi
 
