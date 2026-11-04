@@ -24,6 +24,11 @@ python main.py
 
 ## Screenshot Hasil Eksekusi
 
-- Soal 1: *(tempel screenshot)*
-- Soal 2: *(tempel screenshot)*
-- Soal 3: *(tempel screenshot)*
+### Soal 1: Penghitung BMI
+![Hasil Soal 1](screenshots/soal1.png)
+
+### Soal 2: Pengelolaan Data Nilai Mahasiswa
+![Hasil Soal 2](screenshots/soal2.png)
+
+### Soal 3: Modul Matematika
+![Hasil Soal 3](screenshots/soal3.png)
