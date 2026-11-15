@@ -43,7 +43,10 @@ python main.py
 ## Screenshot Output
 
 ### 1. Penambahan Item dan Katalog
+<img width="994" height="318" alt="image" src="https://github.com/user-attachments/assets/2f491dc0-b42b-4848-9469-b2a4dabf5d5b" />
 
 ### 2. Pencarian dan Status Ketersediaan
+<img width="641" height="306" alt="image" src="https://github.com/user-attachments/assets/2fe0f36a-c4c4-4122-b679-5dd5e2612f93" />
 
 ### 3. Pengembalian, Denda, dan Enforcement
+<img width="1023" height="334" alt="image" src="https://github.com/user-attachments/assets/863fd5af-2c80-4c4d-8f36-3a3010e43360" />
