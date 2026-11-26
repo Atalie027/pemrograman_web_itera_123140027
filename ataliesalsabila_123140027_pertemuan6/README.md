@@ -1,3 +1,4 @@
+<img width="1366" height="768" alt="Screenshot (1959)" src="https://github.com/user-attachments/assets/7b865d1d-76f7-4fcf-9dbd-23d06b1e09e5" />
 # Praktikum Pemrograman Web - Pertemuan 6: RESTful API Pyramid (Mahasiswa & Matakuliah)
 
 ## Identitas Mahasiswa
@@ -104,13 +105,18 @@ curl -X POST http://localhost:6543/api/matakuliah -H "Content-Type: application/
 > Tambahkan tangkapan layar hasil pengujian di sini.
 
 ### 1. Migrasi Alembic dan Seeding
+<img width="1366" height="768" alt="Screenshot (1959)" src="https://github.com/user-attachments/assets/47a04e97-37cf-4202-9436-1a18533f42b5" />
 
 ### 2. Mahasiswa: GET, POST, PUT, DELETE
+<img width="1366" height="768" alt="Screenshot (1960)" src="https://github.com/user-attachments/assets/308331cf-21a9-49b4-825b-83a7cfb238cb" />
 
 ### 3. Matakuliah: GET (daftar dan detail)
+<img width="1366" height="768" alt="Screenshot (1961)" src="https://github.com/user-attachments/assets/e8a4c7b8-0a78-4d39-ba65-1cd64242a792" />
 
 ### 4. Matakuliah: POST (berhasil dan 400)
+<img width="1366" height="768" alt="Screenshot (1962)" src="https://github.com/user-attachments/assets/5db91589-a800-45c7-8f35-627c58c9ec1f" />
 
 ### 5. Matakuliah: PUT
+<img width="1366" height="768" alt="Screenshot (1963)" src="https://github.com/user-attachments/assets/5fe1872e-338b-409b-b275-d6554d4d776c" />
 
-### 6. Matakuliah: DELETE dan 404
+
